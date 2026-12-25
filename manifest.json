@@ -1,0 +1,1296 @@
+{
+  "volume": {
+    "number": 42,
+    "repo": "engineering-mysteries-archive-42",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-42.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-Archive-42.zip",
+    "zip_sha256": "b63969e98bbbad262603fd1ecb18f33b71d1b313555805d47461e46877c84383",
+    "zip_bytes": 384310683,
+    "source_bytes": 384214426,
+    "release_bytes": 759136793,
+    "files": 100,
+    "episodes": [
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463
+    ]
+  },
+  "episodes": [
+    {
+      "number": 446,
+      "title": "How Touchless Faucets Know When to Stop the Water",
+      "description": "How Touchless Faucets Know When to Stop the Water — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28131527,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-446-Captions.srt",
+          "role": "captions",
+          "size": 2557,
+          "sha256": "6c78b34687317d87ce5e52da86b162bf366c7b9acf749dbc4fdac2d17dabd555",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-Captions.srt",
+          "url": "media/446/Engineering-Mysteries-446-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-446-Credits.txt",
+          "role": "credits",
+          "size": 2402,
+          "sha256": "a8663f02e4066d2e181b703d1b965a9ca38bc584c4d106590be1ae66b716102c",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-Credits.txt",
+          "url": "media/446/Engineering-Mysteries-446-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-446-How-Touchless-Faucets-Stop-Water.mp4",
+          "role": "video",
+          "size": 27768970,
+          "sha256": "056a4d3ea5d6b1639378c5db5f50e8b7ebbcafbc11e0a0d7a976c0b3e7e1f517",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-How-Touchless-Faucets-Stop-Water.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-446-How-Touchless-Faucets-Stop-Water.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-446-Narration.txt",
+          "role": "narration",
+          "size": 1560,
+          "sha256": "fd1cea4a695315d1cd3826e460e9b184aca9825d58d9cf3d83d698416aaa27c7",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-Narration.txt",
+          "url": "media/446/Engineering-Mysteries-446-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-446-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 353774,
+          "sha256": "ade4928016296160c6ce40e22e751795090eaca5f13ba302d50df124db0a0e35",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-Thumbnail.jpg",
+          "url": "media/446/Engineering-Mysteries-446-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-446-YouTube.txt",
+          "role": "youtube",
+          "size": 2264,
+          "sha256": "1a955d942954261d3540cbead95b38012ef7abc58b6b5dc0bed340a08ceef21d",
+          "episode": 446,
+          "zip_path": "446/Engineering-Mysteries-446-YouTube.txt",
+          "url": "media/446/Engineering-Mysteries-446-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-446-How-Touchless-Faucets-Stop-Water.mp4",
+      "sha256": "056a4d3ea5d6b1639378c5db5f50e8b7ebbcafbc11e0a0d7a976c0b3e7e1f517",
+      "bytes": 27768970,
+      "thumbnail": "media/446/Engineering-Mysteries-446-Thumbnail.jpg"
+    },
+    {
+      "number": 447,
+      "title": "How Paper Cups Get Their Sealed Bottom and Rolled Rim",
+      "description": "How Paper Cups Get Their Sealed Bottom and Rolled Rim. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8595421,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Captions.srt",
+          "role": "captions",
+          "size": 2076,
+          "sha256": "dcbba9f2a4fe84cb77a1f3efd5d742a8eb3bca1d7afdc863dae0da3a522aa5bc",
+          "episode": 447,
+          "zip_path": "447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Captions.srt",
+          "url": "media/447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Credits.txt",
+          "role": "credits",
+          "size": 1417,
+          "sha256": "3979b87d8cd395b5cfd23ec629e089fbbcb411c14d3f6e665a20e897864bf979",
+          "episode": 447,
+          "zip_path": "447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Credits.txt",
+          "url": "media/447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 292719,
+          "sha256": "0ac4df541a9cd1f3f3d95b28328977f9ab0beded1315406b995f45407911d4f1",
+          "episode": 447,
+          "zip_path": "447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Thumbnail.jpg",
+          "url": "media/447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-YouTube.txt",
+          "role": "youtube",
+          "size": 1664,
+          "sha256": "3588036cd241fdc66a6997b9873806832cd753f89f6b63e423b0ab30994f7bb7",
+          "episode": 447,
+          "zip_path": "447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-YouTube.txt",
+          "url": "media/447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim.mp4",
+          "role": "video",
+          "size": 8297545,
+          "sha256": "b8adcc90dbf9da26817805d165c2c7b6cf9e861f27cddaab86a0cdd48cff1e06",
+          "episode": 447,
+          "zip_path": "447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim.mp4",
+      "sha256": "b8adcc90dbf9da26817805d165c2c7b6cf9e861f27cddaab86a0cdd48cff1e06",
+      "bytes": 8297545,
+      "thumbnail": "media/447/Engineering-Mysteries-447-How-Paper-Cups-Get-Their-Sealed-Bottom-and-Rolled-Rim-Thumbnail.jpg"
+    },
+    {
+      "number": 448,
+      "title": "How Ginger Rhizomes Become Powdered Spice",
+      "description": "How Ginger Rhizomes Become Powdered Spice. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18064030,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Captions.srt",
+          "role": "captions",
+          "size": 2227,
+          "sha256": "1266fec19d3e0a926eebe457fb1b949daa68ef772d4182e94a05e4a968182149",
+          "episode": 448,
+          "zip_path": "448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Captions.srt",
+          "url": "media/448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Credits.txt",
+          "role": "credits",
+          "size": 1908,
+          "sha256": "32ed6fc229cf413990699705fe1ef3c2568c8ddc95b4aff1e2a3e51e6301a08f",
+          "episode": 448,
+          "zip_path": "448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Credits.txt",
+          "url": "media/448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 510678,
+          "sha256": "74ba1baa527ae69409269954ded092293da196eba2cde5a8e8e4e0c5ee543f2b",
+          "episode": 448,
+          "zip_path": "448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Thumbnail.jpg",
+          "url": "media/448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-YouTube.txt",
+          "role": "youtube",
+          "size": 2131,
+          "sha256": "34ed4d9e3660cc18418fcbd7fe779ef480435b84d139098fb4b4cee0066bf894",
+          "episode": 448,
+          "zip_path": "448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-YouTube.txt",
+          "url": "media/448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice.mp4",
+          "role": "video",
+          "size": 17547086,
+          "sha256": "45796b2b17ef3059d2c923cf80532baeaefddc3bf796eecc98f5849c2df165cf",
+          "episode": 448,
+          "zip_path": "448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice.mp4",
+      "sha256": "45796b2b17ef3059d2c923cf80532baeaefddc3bf796eecc98f5849c2df165cf",
+      "bytes": 17547086,
+      "thumbnail": "media/448/Engineering-Mysteries-448-How-Ginger-Rhizomes-Become-Powdered-Spice-Thumbnail.jpg"
+    },
+    {
+      "number": 449,
+      "title": "Why Cargo Ships Carry Ballast Water",
+      "description": "Why Cargo Ships Carry Ballast Water. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12462232,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Captions.srt",
+          "role": "captions",
+          "size": 2228,
+          "sha256": "c5357267c001b59d333f1d94319a4bda8839b538a09965ed37c8cc52fd15074b",
+          "episode": 449,
+          "zip_path": "449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Captions.srt",
+          "url": "media/449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Credits.txt",
+          "role": "credits",
+          "size": 1885,
+          "sha256": "d69a5b7faf034fa39c9d2b3f72acc75609ec248e8d893b71772fcfeab157aa58",
+          "episode": 449,
+          "zip_path": "449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Credits.txt",
+          "url": "media/449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 374795,
+          "sha256": "12e481b430de8f0a2d5540c4dd67b599ffca4dbf5b8a7dc1f281456cb99471e9",
+          "episode": 449,
+          "zip_path": "449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Thumbnail.jpg",
+          "url": "media/449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-YouTube.txt",
+          "role": "youtube",
+          "size": 2096,
+          "sha256": "335d2c030a3136f474d5c652472c70eb6e539b8b76ba07ce79729856ab58d87b",
+          "episode": 449,
+          "zip_path": "449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-YouTube.txt",
+          "url": "media/449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water.mp4",
+          "role": "video",
+          "size": 12081228,
+          "sha256": "1838198ba99a7dabc3eee0cba96c42851526c637692cc520e0b9ca49a92fbb3b",
+          "episode": 449,
+          "zip_path": "449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water.mp4",
+      "sha256": "1838198ba99a7dabc3eee0cba96c42851526c637692cc520e0b9ca49a92fbb3b",
+      "bytes": 12081228,
+      "thumbnail": "media/449/Engineering-Mysteries-449-Why-Cargo-Ships-Carry-Ballast-Water-Thumbnail.jpg"
+    },
+    {
+      "number": 450,
+      "title": "Austria — How the Semmering Railway Crossed the Alps",
+      "description": "Austria — How the Semmering Railway Crossed the Alps. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18695513,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Captions.srt",
+          "role": "captions",
+          "size": 2334,
+          "sha256": "acabd3adf353768b2fe71ac1ba7f763e7b0582e1dac78257a95e2ef8bcb70890",
+          "episode": 450,
+          "zip_path": "450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Captions.srt",
+          "url": "media/450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Credits.txt",
+          "role": "credits",
+          "size": 3188,
+          "sha256": "f2a2b604a78630f7243921d7f5fd2814c8d99814dd135b1a25c81df57d71835e",
+          "episode": 450,
+          "zip_path": "450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Credits.txt",
+          "url": "media/450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 540890,
+          "sha256": "10ef8aa5b7a619e69810f109d6e498d374a0e726e643c60fdaa23c0d7b51a3d3",
+          "episode": 450,
+          "zip_path": "450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Thumbnail.jpg",
+          "url": "media/450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-YouTube.txt",
+          "role": "youtube",
+          "size": 3437,
+          "sha256": "d0d42ea0fcf980ca45d99c96da0cb703e04452b636057ead7062d745a64e9b7e",
+          "episode": 450,
+          "zip_path": "450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-YouTube.txt",
+          "url": "media/450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps.mp4",
+          "role": "video",
+          "size": 18145664,
+          "sha256": "762214790189b299efab2eef7fdd53c9316c19ec9d1ca2fe76dd0eb0aa6c99dc",
+          "episode": 450,
+          "zip_path": "450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps.mp4",
+      "sha256": "762214790189b299efab2eef7fdd53c9316c19ec9d1ca2fe76dd0eb0aa6c99dc",
+      "bytes": 18145664,
+      "thumbnail": "media/450/Engineering-Mysteries-450-Austria-How-the-Semmering-Railway-Crossed-the-Alps-Thumbnail.jpg"
+    },
+    {
+      "number": 451,
+      "title": "Why Hair Dryers Don't Heat Their Entire Housing Equally",
+      "description": "Actual hair dryer use and internal component imagery; patent-documented insulation and separate cooling-air paths as examples, not universal. No appliance dismantling/repair instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 31027899,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-451-Captions.srt",
+          "role": "captions",
+          "size": 2818,
+          "sha256": "1e87e5d9d02fd2435214e58477bfda75b39e60665531d9491f714563118a9b13",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-Captions.srt",
+          "url": "media/451/Engineering-Mysteries-451-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-451-Credits.txt",
+          "role": "credits",
+          "size": 2291,
+          "sha256": "19a0149250c23f1fae2d9e401b51238e2b18deb8696f1ae7c15ab7746fe96854",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-Credits.txt",
+          "url": "media/451/Engineering-Mysteries-451-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-451-Narration.txt",
+          "role": "narration",
+          "size": 1617,
+          "sha256": "c9f5a365e803f851855a040878a653e4f7c7e8f69534a74fd9d8b5007dbe5dc9",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-Narration.txt",
+          "url": "media/451/Engineering-Mysteries-451-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-451-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 585816,
+          "sha256": "a1ac2007f5c01bac49b81f29952f0938fa235e7cd69b0e2b28db8470d2ab6d7b",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-Thumbnail.jpg",
+          "url": "media/451/Engineering-Mysteries-451-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-451-Why-Hair-Dryers-Manage-Heat-At-The-Housing.mp4",
+          "role": "video",
+          "size": 30433112,
+          "sha256": "b636391f9c1811af51d7f548fed19e72ea7ea43d634ed255f90e2b4e86bedd26",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-Why-Hair-Dryers-Manage-Heat-At-The-Housing.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-451-Why-Hair-Dryers-Manage-Heat-At-The-Housing.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-451-YouTube.txt",
+          "role": "youtube",
+          "size": 2245,
+          "sha256": "368d0e988dcb9fb3f276db52e94c2d1778c893284eaf8c5594c6bdfc980e5e3d",
+          "episode": 451,
+          "zip_path": "451/Engineering-Mysteries-451-YouTube.txt",
+          "url": "media/451/Engineering-Mysteries-451-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-451-Why-Hair-Dryers-Manage-Heat-At-The-Housing.mp4",
+      "sha256": "b636391f9c1811af51d7f548fed19e72ea7ea43d634ed255f90e2b4e86bedd26",
+      "bytes": 30433112,
+      "thumbnail": "media/451/Engineering-Mysteries-451-Thumbnail.jpg"
+    },
+    {
+      "number": 452,
+      "title": "How an Electric Motor's Stator Is Made",
+      "description": "Industrial consumer motor overview. Actual motor laminations, windings, opened motor and related generator core construction all clearly identified. No wiring, dimensions, winding patterns, assembly settings or repair instructions.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19947393,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-452-Captions.srt",
+          "role": "captions",
+          "size": 2932,
+          "sha256": "98f7d90a2c64ce8133de581bbf86408db3a95c84cb58f4d7447ce57f13b45bc8",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-Captions.srt",
+          "url": "media/452/Engineering-Mysteries-452-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-452-Credits.txt",
+          "role": "credits",
+          "size": 2051,
+          "sha256": "ce053b3445050d06531d3abc7da388f1a75146aeda2a15f53e0ac87982503234",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-Credits.txt",
+          "url": "media/452/Engineering-Mysteries-452-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-452-How-Electric-Motor-Stators-Are-Made.mp4",
+          "role": "video",
+          "size": 19166493,
+          "sha256": "99b6b5fe63034466b2f50dd322274d8e81efcbee7e9a4b0c765cef99d60079b4",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-How-Electric-Motor-Stators-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-452-How-Electric-Motor-Stators-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-452-Narration.txt",
+          "role": "narration",
+          "size": 1697,
+          "sha256": "b8dbebc490de8b5e4d02361a1000b140975dd76f0f4ea9ae13f35ca073765dba",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-Narration.txt",
+          "url": "media/452/Engineering-Mysteries-452-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-452-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 772171,
+          "sha256": "9b1801b0d1c69edc452f54dec3730ba36745855088e9d0da6cade7fe0c639345",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-Thumbnail.jpg",
+          "url": "media/452/Engineering-Mysteries-452-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-452-YouTube.txt",
+          "role": "youtube",
+          "size": 2049,
+          "sha256": "d1cb73981fbaa2675d02e122f575d3e590689965619199656c53b2664e2a4d83",
+          "episode": 452,
+          "zip_path": "452/Engineering-Mysteries-452-YouTube.txt",
+          "url": "media/452/Engineering-Mysteries-452-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-452-How-Electric-Motor-Stators-Are-Made.mp4",
+      "sha256": "99b6b5fe63034466b2f50dd322274d8e81efcbee7e9a4b0c765cef99d60079b4",
+      "bytes": 19166493,
+      "thumbnail": "media/452/Engineering-Mysteries-452-Thumbnail.jpg"
+    },
+    {
+      "number": 453,
+      "title": "How Dairy Cream Becomes Solid Butter",
+      "description": "Primary dairy science sources and actual cream separation/churn/butter photos, historical reenactment of traditional butter making, original emulsion diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 31524682,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-453-Captions.srt",
+          "role": "captions",
+          "size": 2905,
+          "sha256": "072aa49bab8db8cc6d4973763bd3fcac373b9bdb1f0b45be1cc0fe498048bb1d",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-Captions.srt",
+          "url": "media/453/Engineering-Mysteries-453-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-453-Credits.txt",
+          "role": "credits",
+          "size": 2277,
+          "sha256": "7766b99946d9d2bb74e015a316433b842241ee1c05d7f1ca28a815c655a1e630",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-Credits.txt",
+          "url": "media/453/Engineering-Mysteries-453-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-453-How-Dairy-Cream-Becomes-Solid-Butter.mp4",
+          "role": "video",
+          "size": 30851259,
+          "sha256": "3349ca355c0199144d51cce657c60acb6c458ddaa11051d10e61e434d698e510",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-How-Dairy-Cream-Becomes-Solid-Butter.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-453-How-Dairy-Cream-Becomes-Solid-Butter.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-453-Narration.txt",
+          "role": "narration",
+          "size": 1670,
+          "sha256": "18b51acbc2bf2c6eba6d31487f8f3e05a75aa615b1860702d1a91562c6b0be5b",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-Narration.txt",
+          "url": "media/453/Engineering-Mysteries-453-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-453-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 664368,
+          "sha256": "39dc5d994746cdef75e90b84051d1e47e3164c2e3d1acfeab95e4dd31c29c79b",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-Thumbnail.jpg",
+          "url": "media/453/Engineering-Mysteries-453-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-453-YouTube.txt",
+          "role": "youtube",
+          "size": 2203,
+          "sha256": "db7e52a5ba2ea1050063c19c64d3b28fe73c20408938115c7097ff941ebcfab4",
+          "episode": 453,
+          "zip_path": "453/Engineering-Mysteries-453-YouTube.txt",
+          "url": "media/453/Engineering-Mysteries-453-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-453-How-Dairy-Cream-Becomes-Solid-Butter.mp4",
+      "sha256": "3349ca355c0199144d51cce657c60acb6c458ddaa11051d10e61e434d698e510",
+      "bytes": 30851259,
+      "thumbnail": "media/453/Engineering-Mysteries-453-Thumbnail.jpg"
+    },
+    {
+      "number": 454,
+      "title": "How Fixed Dry Docks Reveal a Ship’s Hull",
+      "description": "Civilian graving dock overview based on OSHA and port records. Real civilian ships, fixed basins, historic shipyard and gates. No operating parameters, structural details or military facility information.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 25202763,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-454-Captions.srt",
+          "role": "captions",
+          "size": 2733,
+          "sha256": "da122484d61c6888a53cf024ce15034bd4db962e4b4d30250edfc4ce0b5dc9e1",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-Captions.srt",
+          "url": "media/454/Engineering-Mysteries-454-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-454-Credits.txt",
+          "role": "credits",
+          "size": 2766,
+          "sha256": "3b01fda59cf5dcdfeb99ae639ff4b96fd6d6d8d896ae68b4cafca32d7879ffbf",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-Credits.txt",
+          "url": "media/454/Engineering-Mysteries-454-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-454-How-Fixed-Dry-Docks-Reveal-A-Ship-Hull.mp4",
+          "role": "video",
+          "size": 24273397,
+          "sha256": "08667184a0fdf290094c696129959320fc70c2867ddbe24760b9a6f0cc0f0cfe",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-How-Fixed-Dry-Docks-Reveal-A-Ship-Hull.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-454-How-Fixed-Dry-Docks-Reveal-A-Ship-Hull.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-454-Narration.txt",
+          "role": "narration",
+          "size": 1566,
+          "sha256": "dfe3c44474dbf9b238dc5d4501068355a89f57dabef242ef04fed31457367930",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-Narration.txt",
+          "url": "media/454/Engineering-Mysteries-454-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-454-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 919564,
+          "sha256": "c8880f76d4a61ea5a53078617fbfdd47bb7d303ff0069cad4183c85cf9233e77",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-Thumbnail.jpg",
+          "url": "media/454/Engineering-Mysteries-454-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-454-YouTube.txt",
+          "role": "youtube",
+          "size": 2737,
+          "sha256": "1127029e7de1813c41afb96d1ac4cf51410c89dcec95318208fa0484cefb1140",
+          "episode": 454,
+          "zip_path": "454/Engineering-Mysteries-454-YouTube.txt",
+          "url": "media/454/Engineering-Mysteries-454-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-454-How-Fixed-Dry-Docks-Reveal-A-Ship-Hull.mp4",
+      "sha256": "08667184a0fdf290094c696129959320fc70c2867ddbe24760b9a6f0cc0f0cfe",
+      "bytes": 24273397,
+      "thumbnail": "media/454/Engineering-Mysteries-454-Thumbnail.jpg"
+    },
+    {
+      "number": 455,
+      "title": "Italy: The 72-Metre Steel Arches Above Milan Central Station",
+      "description": "Italy: The 72-Metre Steel Arches Above Milan Central Station — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 37330798,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-455-Captions.srt",
+          "role": "captions",
+          "size": 2816,
+          "sha256": "b928f59270a1f2a930ab9f6dd93ae44666eb7c4f3af12ae54d9534e90e5d8675",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-Captions.srt",
+          "url": "media/455/Engineering-Mysteries-455-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-455-Credits.txt",
+          "role": "credits",
+          "size": 3153,
+          "sha256": "aa9bbad3977a042700edf84fb4fbe5849809573bee86e840a38bfb5cbc3dbe24",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-Credits.txt",
+          "url": "media/455/Engineering-Mysteries-455-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-455-Italy-Milano-Centrale-Steel-Train-Sheds.mp4",
+          "role": "video",
+          "size": 36519016,
+          "sha256": "65e4829c903b447e275c7e7ac9790d18a7fa3d62a146f4f34ed980ea2eba5f19",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-Italy-Milano-Centrale-Steel-Train-Sheds.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-455-Italy-Milano-Centrale-Steel-Train-Sheds.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-455-Narration.txt",
+          "role": "narration",
+          "size": 1751,
+          "sha256": "987c477ed3aa90b8a27b664c15d1f6124347762cc8c5ff14d7073649f59b3ee1",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-Narration.txt",
+          "url": "media/455/Engineering-Mysteries-455-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-455-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 801137,
+          "sha256": "654e2c38aa33901d8bfa14c93e2a637c89d19b1edd09bad03feb709d979fd2f2",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-Thumbnail.jpg",
+          "url": "media/455/Engineering-Mysteries-455-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-455-YouTube.txt",
+          "role": "youtube",
+          "size": 2925,
+          "sha256": "e33018b9a3caaf50ff1d4666fec95cb34a3af7fdd6cfddd428f3fa0c053aaa92",
+          "episode": 455,
+          "zip_path": "455/Engineering-Mysteries-455-YouTube.txt",
+          "url": "media/455/Engineering-Mysteries-455-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-455-Italy-Milano-Centrale-Steel-Train-Sheds.mp4",
+      "sha256": "65e4829c903b447e275c7e7ac9790d18a7fa3d62a146f4f34ed980ea2eba5f19",
+      "bytes": 36519016,
+      "thumbnail": "media/455/Engineering-Mysteries-455-Thumbnail.jpg"
+    },
+    {
+      "number": 456,
+      "title": "How an Office Chair Rises Without a Motor",
+      "description": "How an Office Chair Rises Without a Motor — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21051979,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-456-Captions.srt",
+          "role": "captions",
+          "size": 2554,
+          "sha256": "a3dbeb8333bc735509c49000782d4ae4e907da1982afeccb69e16c90217395d1",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-Captions.srt",
+          "url": "media/456/Engineering-Mysteries-456-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-456-Credits.txt",
+          "role": "credits",
+          "size": 2386,
+          "sha256": "727ade63435515447b3145f3eeca9fece546e16a2377df61ba3db2895fe7e42c",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-Credits.txt",
+          "url": "media/456/Engineering-Mysteries-456-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-456-Narration.txt",
+          "role": "narration",
+          "size": 1591,
+          "sha256": "c1eef9bc5e312aa359b6a1d2a4b93fe26832e3ec01894780d57a6bf70ddbfffd",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-Narration.txt",
+          "url": "media/456/Engineering-Mysteries-456-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-456-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 260919,
+          "sha256": "9731caf123e70dda42dfea4b3b3b077c3a4020f247cfa02349b824c340aa57e1",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-Thumbnail.jpg",
+          "url": "media/456/Engineering-Mysteries-456-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-456-Why-Office-Chairs-Have-Gas-Springs.mp4",
+          "role": "video",
+          "size": 20782391,
+          "sha256": "739296ee8d263e51f10589c15128c7ab065ea3081953ea4c3851dc0f77b01542",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-Why-Office-Chairs-Have-Gas-Springs.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-456-Why-Office-Chairs-Have-Gas-Springs.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-456-YouTube.txt",
+          "role": "youtube",
+          "size": 2138,
+          "sha256": "f09a0855dc609b667d39e902a36d659ea7d5832a7bd63b43c5a6053479c57d77",
+          "episode": 456,
+          "zip_path": "456/Engineering-Mysteries-456-YouTube.txt",
+          "url": "media/456/Engineering-Mysteries-456-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-456-Why-Office-Chairs-Have-Gas-Springs.mp4",
+      "sha256": "739296ee8d263e51f10589c15128c7ab065ea3081953ea4c3851dc0f77b01542",
+      "bytes": 20782391,
+      "thumbnail": "media/456/Engineering-Mysteries-456-Thumbnail.jpg"
+    },
+    {
+      "number": 457,
+      "title": "How a Tiny Bronze Bearing Stores Its Own Lubricating Oil",
+      "description": "How a Tiny Bronze Bearing Stores Its Own Lubricating Oil — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20559203,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-457-Captions.srt",
+          "role": "captions",
+          "size": 2840,
+          "sha256": "a0c9aaaaf2c6cc68caec0bed5b0c277c5e00436da7a6fb982fa12c5e752090b3",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-Captions.srt",
+          "url": "media/457/Engineering-Mysteries-457-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-457-Credits.txt",
+          "role": "credits",
+          "size": 2300,
+          "sha256": "4de993fdce171c75353b286c3255cf23433533cc16ab4f372fec58518d2820bc",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-Credits.txt",
+          "url": "media/457/Engineering-Mysteries-457-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-457-How-Sintered-Bronze-Bushings-Are-Made.mp4",
+          "role": "video",
+          "size": 20155530,
+          "sha256": "8c20e76c427aa69b48192fa900489f2e76e12cfaf85d11026a0eff4b7121c890",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-How-Sintered-Bronze-Bushings-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-457-How-Sintered-Bronze-Bushings-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-457-Narration.txt",
+          "role": "narration",
+          "size": 1707,
+          "sha256": "792a4e12dc9bd20fa485907056c10fbb7a73262556e23467aec8846889b84667",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-Narration.txt",
+          "url": "media/457/Engineering-Mysteries-457-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-457-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 394759,
+          "sha256": "4c054141097b03cd3d5420fe702b21c4b9f02fe0c7260f936a494a580ac52d68",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-Thumbnail.jpg",
+          "url": "media/457/Engineering-Mysteries-457-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-457-YouTube.txt",
+          "role": "youtube",
+          "size": 2067,
+          "sha256": "9d62597d00802553abe3f0ec04bf38211d179c117c21254b311dc9bcbedf5b96",
+          "episode": 457,
+          "zip_path": "457/Engineering-Mysteries-457-YouTube.txt",
+          "url": "media/457/Engineering-Mysteries-457-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-457-How-Sintered-Bronze-Bushings-Are-Made.mp4",
+      "sha256": "8c20e76c427aa69b48192fa900489f2e76e12cfaf85d11026a0eff4b7121c890",
+      "bytes": 20155530,
+      "thumbnail": "media/457/Engineering-Mysteries-457-Thumbnail.jpg"
+    },
+    {
+      "number": 458,
+      "title": "How Soybeans Turn Into White Blocks of Tofu",
+      "description": "How Soybeans Turn Into White Blocks of Tofu — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39166057,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-458-Captions.srt",
+          "role": "captions",
+          "size": 2820,
+          "sha256": "0c50dd5ab841e56537fe5238c252f9b68baa809ea5384ac6d1531ebdb9e6a911",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-Captions.srt",
+          "url": "media/458/Engineering-Mysteries-458-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-458-Credits.txt",
+          "role": "credits",
+          "size": 3049,
+          "sha256": "d3d16ddcbbdd017320bc4bee7c20ac87ae3d3f2d9f34da910823cf5bba710c65",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-Credits.txt",
+          "url": "media/458/Engineering-Mysteries-458-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-458-From-Soybeans-To-Tofu.mp4",
+          "role": "video",
+          "size": 38584822,
+          "sha256": "cec83437e409ec0c0c25aa06dfa23e0b2aba7cb12eb7983f057434f7d96a94a1",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-From-Soybeans-To-Tofu.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-458-From-Soybeans-To-Tofu.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-458-Narration.txt",
+          "role": "narration",
+          "size": 1687,
+          "sha256": "fc95da517f76d588b01197b520f76f732d1a7f45b77a83c9965be5b4fd9bb331",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-Narration.txt",
+          "url": "media/458/Engineering-Mysteries-458-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-458-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 570876,
+          "sha256": "2e683794fc44b0e3eadf9f1f0889c5faa7d416cdfbc2728560810cdeae6c638f",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-Thumbnail.jpg",
+          "url": "media/458/Engineering-Mysteries-458-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-458-YouTube.txt",
+          "role": "youtube",
+          "size": 2803,
+          "sha256": "bb73fc5b6e988b754be246386e2c1c7421f6ef13d327e8dd33bddd44c71e6ebc",
+          "episode": 458,
+          "zip_path": "458/Engineering-Mysteries-458-YouTube.txt",
+          "url": "media/458/Engineering-Mysteries-458-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-458-From-Soybeans-To-Tofu.mp4",
+      "sha256": "cec83437e409ec0c0c25aa06dfa23e0b2aba7cb12eb7983f057434f7d96a94a1",
+      "bytes": 38584822,
+      "thumbnail": "media/458/Engineering-Mysteries-458-Thumbnail.jpg"
+    },
+    {
+      "number": 459,
+      "title": "Why Cargo Ships Have Sliding Hatch Covers",
+      "description": "Why Cargo Ships Have Sliding Hatch Covers. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14749198,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Captions.srt",
+          "role": "captions",
+          "size": 2084,
+          "sha256": "7819c1b7fe57579da8712e91cd46fb291b4397fb47c2be2f97beee4903a8b6a6",
+          "episode": 459,
+          "zip_path": "459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Captions.srt",
+          "url": "media/459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Credits.txt",
+          "role": "credits",
+          "size": 1829,
+          "sha256": "5b8a835c606253dfc7dc39b67e6e8e2aed66f63b9adfdd099a0634d0c6c4cb99",
+          "episode": 459,
+          "zip_path": "459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Credits.txt",
+          "url": "media/459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 604260,
+          "sha256": "1d16be9a2481eccd1362980530ef70b8827cb92f649b10b27b6f793b6b4aaa9a",
+          "episode": 459,
+          "zip_path": "459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Thumbnail.jpg",
+          "url": "media/459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-YouTube.txt",
+          "role": "youtube",
+          "size": 2052,
+          "sha256": "fa3271cd8204381afb5325f1f1223ffc2c7e312a99ee0f1c05e26c941180d8be",
+          "episode": 459,
+          "zip_path": "459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-YouTube.txt",
+          "url": "media/459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers.mp4",
+          "role": "video",
+          "size": 14138973,
+          "sha256": "f8302c88d3424de7f9fd5b660e8bb8eca41be598a5b283a7d579fae4b4d45e23",
+          "episode": 459,
+          "zip_path": "459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers.mp4",
+      "sha256": "f8302c88d3424de7f9fd5b660e8bb8eca41be598a5b283a7d579fae4b4d45e23",
+      "bytes": 14138973,
+      "thumbnail": "media/459/Engineering-Mysteries-459-Why-Cargo-Ships-Have-Sliding-Hatch-Covers-Thumbnail.jpg"
+    },
+    {
+      "number": 460,
+      "title": "Norway — How the Atlantic Ocean Road Crosses the Sea",
+      "description": "Norway — How the Atlantic Ocean Road Crosses the Sea. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14557888,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Captions.srt",
+          "role": "captions",
+          "size": 2225,
+          "sha256": "01577efba8a76a4f65246020703309e56e071e0c4c3b4c1db332c70d7af97c2d",
+          "episode": 460,
+          "zip_path": "460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Captions.srt",
+          "url": "media/460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Credits.txt",
+          "role": "credits",
+          "size": 2642,
+          "sha256": "bdfcdfa5175c9b3d831fbf837bc6669a35078eaef9c59de5ccc6ba18b71964d4",
+          "episode": 460,
+          "zip_path": "460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Credits.txt",
+          "url": "media/460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 363164,
+          "sha256": "f219f97a88260879ed9e2f70d68cffe51f2093297de16d16a30d3282e52db1db",
+          "episode": 460,
+          "zip_path": "460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Thumbnail.jpg",
+          "url": "media/460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-YouTube.txt",
+          "role": "youtube",
+          "size": 2891,
+          "sha256": "babb0d1965fe62e0f42a3317e6338728e480eb27ede342ec28432392addfa086",
+          "episode": 460,
+          "zip_path": "460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-YouTube.txt",
+          "url": "media/460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea.mp4",
+          "role": "video",
+          "size": 14186966,
+          "sha256": "05ec674b5ee7ae7f1c1cd455f687bb97535cc01373da30e87fc6412816fa1e39",
+          "episode": 460,
+          "zip_path": "460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea.mp4",
+      "sha256": "05ec674b5ee7ae7f1c1cd455f687bb97535cc01373da30e87fc6412816fa1e39",
+      "bytes": 14186966,
+      "thumbnail": "media/460/Engineering-Mysteries-460-Norway-How-the-Atlantic-Ocean-Road-Crosses-the-Sea-Thumbnail.jpg"
+    },
+    {
+      "number": 461,
+      "title": "How Squeeze Sports Bottles Have Self Closing Valves",
+      "description": "How Squeeze Sports Bottles Have Self Closing Valves. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Everyday Engineering",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9160900,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Captions.srt",
+          "role": "captions",
+          "size": 2110,
+          "sha256": "26c6236df7416f0bba7120497fda36c3f82acb7382d6947327785af70af7089b",
+          "episode": 461,
+          "zip_path": "461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Captions.srt",
+          "url": "media/461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Credits.txt",
+          "role": "credits",
+          "size": 1460,
+          "sha256": "3db73cdeea6eee88459bc5cee2a0fad9099c60d381a507f9891b325461944704",
+          "episode": 461,
+          "zip_path": "461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Credits.txt",
+          "url": "media/461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 314454,
+          "sha256": "9e3db2b957d10e1b12538a57acc58e2e666fb47cb51bc9fb68748cac2397cb72",
+          "episode": 461,
+          "zip_path": "461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Thumbnail.jpg",
+          "url": "media/461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-YouTube.txt",
+          "role": "youtube",
+          "size": 1703,
+          "sha256": "6bcf72804d115ae469974cf2542602c987d1d389eaba43a554ae7b500c7e5d78",
+          "episode": 461,
+          "zip_path": "461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-YouTube.txt",
+          "url": "media/461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves.mp4",
+          "role": "video",
+          "size": 8841173,
+          "sha256": "141aea287a3dc095fa8e9bbececbfa8c62c5f55b90455f044e33c78e044465a1",
+          "episode": 461,
+          "zip_path": "461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves.mp4",
+      "sha256": "141aea287a3dc095fa8e9bbececbfa8c62c5f55b90455f044e33c78e044465a1",
+      "bytes": 8841173,
+      "thumbnail": "media/461/Engineering-Mysteries-461-How-Squeeze-Sports-Bottles-Have-Self-Closing-Valves-Thumbnail.jpg"
+    },
+    {
+      "number": 462,
+      "title": "How Polyester Carpet Gets Its Fluffy Surface",
+      "description": "How Polyester Carpet Gets Its Fluffy Surface. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "How Things Are Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12126369,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Captions.srt",
+          "role": "captions",
+          "size": 2101,
+          "sha256": "b8982511dcd09c9bf07045317abcce38ae204da32c25fec4a455636fdaa34b8f",
+          "episode": 462,
+          "zip_path": "462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Captions.srt",
+          "url": "media/462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Credits.txt",
+          "role": "credits",
+          "size": 1824,
+          "sha256": "8f0b2e06159d349293eac11909d119223b289f189e100175117cabd3149f7216",
+          "episode": 462,
+          "zip_path": "462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Credits.txt",
+          "url": "media/462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 385248,
+          "sha256": "646f3d87796b57167c1b41808f8d7ca09ec7da776bff194947da605718f868c7",
+          "episode": 462,
+          "zip_path": "462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Thumbnail.jpg",
+          "url": "media/462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-YouTube.txt",
+          "role": "youtube",
+          "size": 2053,
+          "sha256": "47fa058bb745cae9995eae1558f8a5f70541b29d1a2912b0da0d497191d7f4d6",
+          "episode": 462,
+          "zip_path": "462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-YouTube.txt",
+          "url": "media/462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface.mp4",
+          "role": "video",
+          "size": 11735143,
+          "sha256": "4965f402981d6628765ba78e4b01eb320f9af5a4bcff1482c33a5a14e9cde6a4",
+          "episode": 462,
+          "zip_path": "462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface.mp4",
+      "sha256": "4965f402981d6628765ba78e4b01eb320f9af5a4bcff1482c33a5a14e9cde6a4",
+      "bytes": 11735143,
+      "thumbnail": "media/462/Engineering-Mysteries-462-How-Polyester-Carpet-Gets-Its-Fluffy-Surface-Thumbnail.jpg"
+    },
+    {
+      "number": 463,
+      "title": "How Liquid Milk Becomes a Dry Powder",
+      "description": "How Liquid Milk Becomes a Dry Powder — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21860574,
+      "archive": "engineering-mysteries-archive-42",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-463-Captions.srt",
+          "role": "captions",
+          "size": 2657,
+          "sha256": "d07ea75049068f8755003e97bd5094ec21010f680fdf1cbe4b4235742cf0e9ed",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-Captions.srt",
+          "url": "media/463/Engineering-Mysteries-463-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-463-Credits.txt",
+          "role": "credits",
+          "size": 2785,
+          "sha256": "caf1e3e0f647a6e81a9f25aefc550b10d8f48752a406a6c12f8adf50e2ea3990",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-Credits.txt",
+          "url": "media/463/Engineering-Mysteries-463-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-463-From-Liquid-Milk-To-Powder.mp4",
+          "role": "video",
+          "size": 21317342,
+          "sha256": "f46f2ae4002a53cbd9aecb10285a10a501a2cabec8602c470a2fe5012292447d",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-From-Liquid-Milk-To-Powder.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-463-From-Liquid-Milk-To-Powder.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-463-Narration.txt",
+          "role": "narration",
+          "size": 1660,
+          "sha256": "be8fd1e35977fa588cb4124bb1422751f2e4240e4bdf3d0fca811f34bb98371d",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-Narration.txt",
+          "url": "media/463/Engineering-Mysteries-463-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-463-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 533598,
+          "sha256": "3a322313d27f9fee76f6a561f421b33a65f594b7f29352fcbc23351bc2fb0976",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-Thumbnail.jpg",
+          "url": "media/463/Engineering-Mysteries-463-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-463-YouTube.txt",
+          "role": "youtube",
+          "size": 2532,
+          "sha256": "1a16bf98af8a17d1b53ce21865301cc8a0bd6d1dc4b745832e22532c46919669",
+          "episode": 463,
+          "zip_path": "463/Engineering-Mysteries-463-YouTube.txt",
+          "url": "media/463/Engineering-Mysteries-463-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-42/releases/download/archive-v1/Engineering-Mysteries-463-From-Liquid-Milk-To-Powder.mp4",
+      "sha256": "f46f2ae4002a53cbd9aecb10285a10a501a2cabec8602c470a2fe5012292447d",
+      "bytes": 21317342,
+      "thumbnail": "media/463/Engineering-Mysteries-463-Thumbnail.jpg"
+    }
+  ]
+}
